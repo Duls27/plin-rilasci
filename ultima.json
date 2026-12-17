@@ -1,8 +1,8 @@
 {
-  "versione": "1.0.0",
+  "versione": "1.1.0",
   "link": "https://github.com/Duls27/plin-rilasci/releases/latest/download/Plin.apk",
   "note": {
-    "it": "Prima versione per gli amici.\n• Benvenuto in cinque schermate\n• Satellite degli acquisti online sulla mappa\n• Filtro per conto in Movimenti\n• Segnala un problema da Aiuto",
-    "en": "First version for friends.\n• Five-screen welcome\n• Online purchases satellite on the map\n• Account filter in Transactions\n• Report a problem from Help"
+    "it": "Cosa c'è di nuovo\n• Primo avvio: conti e carte in due passi, con nome della carta (es. Debito ING •••• 1641) e Salta\n• Movimenti: Tutti/Uscite/Entrate compatto, conti ed etichette si aprono sul posto\n• Mappa: filtri Mese/Anno e griglia dei gruppi con spese nel periodo\n• Tour nuovo: fumetto più grande, al massimo 6 passi, con Salta e Avanti\n• Scorrimento Modifica/Elimina con angoli arrotondati\n• Tolta l'importazione dal vecchio Bilancio v2",
+    "en": "What's new\n• First run: accounts and cards in two steps, with a card name (e.g. ING Debit •••• 1641) and Skip\n• Transactions: compact All/Expenses/Income, accounts and labels open in place\n• Map: Month/Year filters and a grid of groups with spending in the period\n• New tour: bigger bubble, at most 6 steps, with Skip and Next\n• Edit/Delete swipe with rounded corners\n• Removed the import from the old Bilancio v2"
   }
 }
