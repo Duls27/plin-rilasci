@@ -1,8 +1,8 @@
 {
-  "versione": "1.1.2",
+  "versione": "1.1.3",
   "link": "https://github.com/Duls27/plin-rilasci/releases/latest/download/Plin.apk",
   "note": {
-    "it": "Cosa c'è di nuovo\n• Bug fix tour iniziale",
-    "en": "What's new\n• Bug fix initial tour"
+    "it": "Cosa c'è di nuovo\n• Benvenuto: la seconda schermata mostra il telefono con Google Wallet che paga al POS\n• Segnala un problema e Suggerisci una modifica aprono una mail già pronta, solo con dati tecnici\n• In Aiuto: Informativa privacy e la firma con la versione di Plin\n• Sotto Accedi con Google: il link all'informativa privacy\n• Il riquadro di chiusura del bilancio non esce più dallo schermo",
+    "en": "What's new\n• Welcome: the second screen shows the phone paying at the card terminal with Google Wallet\n• Report a problem and Suggest a change open a ready-made email, with technical details only\n• In Help: Privacy policy and the signature with the Plin version\n• Below Sign in with Google: the link to the privacy policy\n• The close-the-year box no longer runs off the screen"
   }
 }
