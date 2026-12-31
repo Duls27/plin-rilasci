@@ -1,8 +1,8 @@
 {
-  "versione": "1.2.1",
+  "versione": "1.2.2",
   "link": "https://github.com/Duls27/plin-rilasci/releases/latest/download/Plin.apk",
   "note": {
-    "it": "Cosa c'è di nuovo\n• Su Android torna il tastierino della 1.1.3\n• Pagamenti automatici più semplice: in alto lo stato, \"Collega Google Wallet\" solo quando serve\n• Nuovo riquadro \"Come Plin capisce la categoria\": negozi già visti, posizione, le tue regole e Aiuto AI, nell'ordine in cui li usa\n• \"Negozi già visti\": l'elenco dei negozi ricordati, e puoi farne dimenticare uno\n• Le regole automatiche si spostano qui da Categorie, tutte com'erano\n• \"Avanzate\" raccoglie app ascoltate, batteria, la tua chiave Gemini (facoltativa), notifiche lette e Rifai il collegamento\n• Margini uguali in tutti i riquadri",
-    "en": "What's new\n• On Android the 1.1.3 keypad is back\n• Simpler Automatic payments: the status at the top, \"Connect Google Wallet\" only when needed\n• New \"How Plin works out the category\" box: shops already seen, location, your rules and AI help, in the order it uses them\n• \"Shops already seen\": the list of remembered shops, and you can make it forget one\n• Automatic rules move here from Categories, all as they were\n• \"Advanced\" gathers listened apps, battery, your Gemini key (optional), notifications read and Connect again\n• Same margins in every box"
+    "it": "Cosa c'è di nuovo\n• \"Avanzate\" in Pagamenti automatici è divisa in tre gruppi: Da dove legge i pagamenti, Se un pagamento non arriva, Aiuto AI con la tua chiave\n• Su Android Plin legge solo Google Wallet e Google Play Services: niente altre app da aggiungere\n• Voci con nomi più chiari: Non fermare Plin, Controlla i permessi, Cosa ha letto Plin\n• Testi più semplici in Categorie e nelle domande frequenti",
+    "en": "What's new\n• \"Advanced\" in Automatic payments is split into three groups: Where Plin reads payments from, If a payment doesn't come through, AI help with your own key\n• On Android Plin only reads Google Wallet and Google Play Services: no other apps to add\n• Clearer names: Don't stop Plin, Check permissions, What Plin has read\n• Simpler texts in Categories and in the FAQ"
   }
 }
